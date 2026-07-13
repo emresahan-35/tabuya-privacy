@@ -1,0 +1,2 @@
+OWNERDOMAIN=emresahan-35.github.io
+google.com, pub-8901344087411874, DIRECT, f08c47fec0942fa0
